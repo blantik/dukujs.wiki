@@ -7,3 +7,4 @@ npm install duku -g
 use
 ```
 duku myproject
+```
